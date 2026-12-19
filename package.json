@@ -1,0 +1,28 @@
+{
+  "name": "aangan",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "python -m pytest -q",
+    "build": "vite build",
+    "start": "python -m uvicorn main:app --host 0.0.0.0 --port 3000"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource/bodoni-moda": "^5.3.1",
+    "@fontsource/caveat": "^5.3.1",
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/dm-sans": "^5.3.1",
+    "chart.js": "^4.6.3",
+    "leaflet": "^1.9.4",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^6.4.6"
+  }
+}

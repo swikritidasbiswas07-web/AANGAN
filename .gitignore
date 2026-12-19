@@ -1,0 +1,11 @@
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+*.db
+*.db.seed
+*.db-journal
+.env
+.vscode/
+*.zip
+.pytest_cache/
